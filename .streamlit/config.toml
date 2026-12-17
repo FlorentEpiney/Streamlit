@@ -1,0 +1,13 @@
+# Streamlit theme and server settings (read automatically when running from this folder).
+[theme]
+base = "light"
+primaryColor = "#257de0"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f3f4f6"
+textColor = "#191919"
+
+[server]
+runOnSave = true          # reload the page when a .py file is saved
+
+[browser]
+gatherUsageStats = false
